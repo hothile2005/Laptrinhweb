@@ -189,8 +189,6 @@
             </div>
             <!-- /.navbar-static-side /menu left -->
         </nav>
-    </div> <!-- /#wrapper -->
-
 <!-- jQuery -->
 <script src="bower_components/jquery/dist/jquery.min.js"></script>
 
@@ -215,5 +213,6 @@
         });
     });
 </script>
+    </div> <!-- /#wrapper -->
 </body>
 </html>
